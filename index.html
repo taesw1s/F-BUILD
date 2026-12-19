@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171815">
+  <meta name="description" content="F-BUILD — подбор и комплектация материалами для ремонта квартир. Оставьте заявку, чтобы уточнить стоимость и наличие.">
+  <title>F-BUILD — материалы для вашего пространства</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><span>F-BUILD / SAMARA</span><span>МАТЕРИАЛЫ ДЛЯ РЕМОНТА И ОТДЕЛКИ</span><a href="#contacts">СВЯЗАТЬСЯ ↗</a></div>
+  <header class="header">
+    <a class="logo" href="#top" aria-label="F-BUILD — на главную">F<span>·</span>BUILD</a>
+    <nav class="nav" id="nav"><a href="#catalog">Каталог</a><a href="#approach">Подход</a><a href="#steps">Как работаем</a><a href="#contacts">Контакты</a></nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
+    <a class="header-cta" href="#contacts">Обсудить задачу <span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span> ПОДБОР И КОМПЛЕКТАЦИЯ · САМАРА</div>
+        <h1>Основа хорошего<br><em>ремонта —</em> правильные<br>материалы.</h1>
+        <p class="hero-lead">Помогаем подобрать материалы для квартиры, собрать понятный запрос и организовать поставку по согласованию.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#catalog">Изучить каталог <span>↘</span></a><button class="text-button" data-open="requestModal">Получить консультацию <span>↗</span></button></div>
+        <div class="hero-note"><span>01 / 03</span><span>ОТ ЧЕРНОВОЙ ОТДЕЛКИ ДО ДЕТАЛЕЙ ИНТЕРЬЕРА</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo" role="img" aria-label="Современный интерьер квартиры в натуральных оттенках"></div>
+        <div class="hero-stamp"><span>F</span><small>BUILD<br>YOUR SPACE</small></div>
+        <div class="vertical-caption">MATERIALS · DETAILS · SPACE</div>
+      </div>
+    </section>
+
+    <section class="intro section-pad" id="approach">
+      <div class="section-kicker">01 — НАШ ПОДХОД</div>
+      <div class="intro-grid"><h2>Не просто список<br>покупок. <em>Продуманная</em><br>комплектация.</h2><div class="intro-text"><p>Ремонт складывается из сотен решений. Важно, чтобы материалы сочетались между собой, подходили под задачу и укладывались в план.</p><p>F-BUILD помогает разобраться в выборе и собрать запрос по нужным позициям. Наличие, стоимость и сроки подтверждаем отдельно — до оформления заказа.</p><a class="underlink" href="#steps">Узнать, как это устроено <span>↗</span></a></div></div>
+    </section>
+
+    <section class="catalog section-pad" id="catalog">
+      <div class="section-heading"><div><div class="section-kicker">02 — НАПРАВЛЕНИЯ</div><h2>Каталог <em>материалов</em></h2></div><p>Выберите категорию — поможем уточнить характеристики, стоимость и доступность.</p></div>
+      <div class="category-grid">
+        <button class="category-card card-tile" data-category="Плитка и керамогранит"><span class="card-index">01 / FINISH</span><span class="category-bottom"><strong>Плитка и<br>керамогранит</strong><span class="round-arrow">↗</span></span></button>
+        <button class="category-card card-floor" data-category="Напольные покрытия"><span class="card-index">02 / FLOOR</span><span class="category-bottom"><strong>Напольные<br>покрытия</strong><span class="round-arrow">↗</span></span></button>
+        <button class="category-card card-wall" data-category="Обои и краски"><span class="card-index">03 / WALL</span><span class="category-bottom"><strong>Обои<br>и краски</strong><span class="round-arrow">↗</span></span></button>
+        <button class="category-card card-mix" data-category="Сухие смеси"><span class="card-index">04 / BASE</span><span class="category-bottom"><strong>Сухие<br>смеси</strong><span class="round-arrow">↗</span></span></button>
+        <button class="category-card card-door" data-category="Двери и фурнитура"><span class="card-index">05 / DETAIL</span><span class="category-bottom"><strong>Двери и<br>фурнитура</strong><span class="round-arrow">↗</span></span></button>
+        <button class="category-card card-bath" data-category="Сантехника"><span class="card-index">06 / BATH</span><span class="category-bottom"><strong>Сантехника</strong><span class="round-arrow">↗</span></span></button>
+        <button class="category-card card-light" data-category="Электрика и освещение"><span class="card-index">07 / LIGHT</span><span class="category-bottom"><strong>Электрика<br>и освещение</strong><span class="round-arrow">↗</span></span></button>
+        <button class="category-card card-tools" data-category="Инструменты и расходники"><span class="card-index">08 / TOOLS</span><span class="category-bottom"><strong>Инструменты<br>и расходники</strong><span class="round-arrow">↗</span></span></button>
+      </div>
+      <div class="catalog-foot"><span>НУЖНО НЕСКОЛЬКО КАТЕГОРИЙ?</span><button class="underlink" data-open="requestModal">Собрать запрос на комплектацию <span>↗</span></button></div>
+    </section>
+
+    <section class="manifesto">
+      <div class="manifesto-image"></div><div class="manifesto-copy"><div class="section-kicker">03 — ПРИНЦИП F-BUILD</div><h2>Сначала разобраться.<br><em>Потом выбирать.</em></h2><p>Мы не обещаем неподтверждённые цены и наличие. Сначала выясняем задачу, затем уточняем варианты и условия поставки.</p><div class="manifesto-sign">F-BUILD <span>·</span> SAMARA</div></div>
+    </section>
+
+    <section class="steps section-pad" id="steps"><div class="section-heading"><div><div class="section-kicker">04 — ПРОЦЕСС</div><h2>Понятно <em>по шагам</em></h2></div><p>Каждый запрос начинаем с деталей — чтобы не предлагать лишнего.</p></div>
+      <div class="steps-grid"><article class="step"><span>01</span><h3>Расскажите о задаче</h3><p>Что ремонтируете, какие материалы нужны и в каком объёме.</p></article><article class="step"><span>02</span><h3>Уточняем параметры</h3><p>Разбираемся в характеристиках, объёмах и предпочтениях.</p></article><article class="step"><span>03</span><h3>Сверяем условия</h3><p>Уточняем стоимость, наличие и возможные сроки у поставщиков.</p></article><article class="step"><span>04</span><h3>Согласуем решение</h3><p>Вы получаете информацию для принятия решения без скрытых обещаний.</p></article></div>
+    </section>
+
+    <section class="contact-band" id="contacts"><div><div class="section-kicker">05 — ОБРАТНАЯ СВЯЗЬ</div><h2>Начнём с вашей<br><em>задачи.</em></h2></div><div class="contact-side"><p>Оставьте контакты и коротко опишите, что нужно для ремонта. Мы свяжемся, чтобы уточнить детали.</p><button class="button button-light" data-open="requestModal">Оставить заявку <span>↗</span></button><small>Самара и область · По предварительному согласованию</small></div></section>
+  </main>
+
+  <footer class="footer"><a class="logo logo-footer" href="#top">F<span>·</span>BUILD</a><span>МАТЕРИАЛЫ ДЛЯ ПРОДУМАННОГО РЕМОНТА</span><a href="#top">НАВЕРХ ↑</a><small>© <span id="year"></span> F-BUILD. Информация на сайте носит ознакомительный характер.</small></footer>
+
+  <div class="modal" id="requestModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><div class="modal-panel"><button class="modal-close" data-close aria-label="Закрыть">×</button><div class="section-kicker">ЗАЯВКА F-BUILD</div><h2>Расскажите<br><em>о задаче.</em></h2><p class="modal-intro">Уточним детали и вернёмся к вам с ответом.</p><form id="requestForm"><label>Что вас интересует<input name="order" id="orderField" placeholder="Например, плитка для ванной" maxlength="300" required></label><label>Объём или количество<input name="quantity" placeholder="Например, 35 м²" maxlength="80"></label><label>Телефон для связи<input name="phone" type="tel" placeholder="+7 (___) ___-__-__" maxlength="30" required></label><label>Дополнительная информация<textarea name="comment" rows="3" maxlength="1000" placeholder="Размеры, пожелания, адрес объекта — если удобно"></textarea></label><button class="button button-dark submit-button" type="submit">Отправить заявку <span>↗</span></button><p class="form-status" id="formStatus" aria-live="polite"></p><small class="privacy-note">Нажимая кнопку, вы соглашаетесь на обработку данных для ответа на заявку.</small></form></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
